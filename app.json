@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "nexdrive-app",
+    "slug": "nexdrive-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Autoriser NEXDRIVE à utiliser votre position pour le suivi des trajets en temps réel et la fonction SOS."
+        }
+      ],
+      "expo-audio",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NEXDRIVE a besoin d'accéder à vos photos pour envoyer vos documents (permis, carte grise, assurance)."
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-asset"
+    ]
+  }
+}

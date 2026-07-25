@@ -1,0 +1,11 @@
+# Les fichiers téléversés (documents KYC) sont des données personnelles sensibles.
+# On autorise leur lecture directe (nécessaire pour la prévisualisation dans
+# l'espace admin), mais on interdit l'exécution de tout script pour éviter
+# qu'un fichier malveillant téléversé ne soit exécuté par le serveur.
+<FilesMatch "\.(php|php3|php4|php5|phtml|pl|py|cgi|sh)$">
+  Require all denied
+</FilesMatch>
+
+# Empêche l'exécution PHP dans ce dossier même si la config globale l'active.
+php_flag engine off
+Options -ExecCGI
